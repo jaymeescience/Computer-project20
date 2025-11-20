@@ -1,0 +1,74 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Background */
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #1e90ff, #0a63b8);
+}
+
+/* Login Frame */
+.loginframe {
+    width: 350px;
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0px 6px 20px rgba(0,0,0,0.2);
+    text-align: center;
+}
+
+.loginframe h1 {
+    margin-bottom: 25px;
+    color: #0a63b8;
+    font-size: 28px;
+    letter-spacing: 1px;
+}
+
+/* Labels */
+.loginframe label {
+    display: block;
+    text-align: left;
+    margin-bottom: 5px;
+    margin-top: 15px;
+    font-weight: 600;
+}
+
+/* Input Fields */
+.loginform {
+    width: 100%;
+    padding: 10px;
+    border: 2px solid #ccc;
+    border-radius: 8px;
+    outline: none;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.loginform:focus {
+    border-color: #1e90ff;
+}
+
+/* Login Button */
+.loginbutton {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    background: #1e90ff;
+    color: white;
+    font-size: 16px;
+    border-radius: 8px;
+    margin-top: 20px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.loginbutton:hover {
+    background: #0a63b8;
+}

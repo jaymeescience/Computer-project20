@@ -1,0 +1,154 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body{
+    font-family: Arial, sans-serif;
+    background: #f8f9fa;
+    color: #333;
+    line-height: 1.6;
+}
+
+
+header{
+    background: #343a40;
+    color: #ffffffff;
+    padding: 15px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+
+header h1{
+    font-size: 1.8rem;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo img {
+  height: 40px;
+  width: 40px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.logo h1 {
+  font-size: 1.8rem;
+  letter-spacing: 1px;
+  color: #00b4d8; /* bright accent color */
+}
+
+
+nav ul{
+    list-style: none;
+    display: flex;
+    gap: 15px;
+}
+
+
+nav a{
+    color: #ffffff;
+    text-decoration: none;
+    padding: 5px 10px;
+    transition: background 0.3s;
+}
+
+
+nav a:hover, nav a.active{
+    background: #495057;
+    border-radius: 5px;
+}
+
+
+.products{
+    padding: 30px 20px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+
+.product-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+  justify-items: center; /* centers each card horizontally */
+  align-items: start; /* keeps top edges aligned */
+}
+
+.product-card {
+  background: #ffffff;
+  border-radius: 10px;
+  padding: 20px;
+  text-align: center;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.15);
+  transition: transform 0.2s;
+  width: 100%;
+  max-width: 260px; /* keeps consistent width */
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+
+.product-card:hover{
+    transform: translateY(-5px);
+
+
+}
+
+
+.product-card img {
+  max-width: 100%;
+  height: 180px;
+  object-fit: contain;
+  border-radius: 6px;
+}
+
+
+.product-card h3{
+    margin: 10px 0;
+}
+
+
+.product-card button{
+    background: #0056b3;
+    color: #ffffff; 
+    border: none;
+    padding: 8px 15px;
+    margin-top: 10px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+
+.product-card button:hover{
+    background: #007bff;
+}
+
+.ad-banner {
+  width: 100%;
+  text-align: center;
+  margin: 20px 0;
+}
+
+.ad-banner img {
+  width: 50%;
+  max-width: 1200px;
+  height: auto;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+  transition: transform 0.3s ease;
+}
+
+.ad-banner img:hover {
+  transform: scale(1.02);
+}
